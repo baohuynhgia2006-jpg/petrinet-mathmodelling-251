@@ -1,0 +1,24 @@
+Places: ['04f1e850-bbe1-40f3-a946-580daa43e9bd', '6c62ac95-6327-4abd-ad31-4218692decae', '2f0245b8-7d77-4747-99ac-ff0863181d8b', '17c67894-9ae2-43a0-805f-140dc4f80c87', '1cd17b2d-bd45-4afa-81b6-97f61fb21e36', 'f2bd962c-1b31-4d38-aae7-cdbccc20b03e']
+Place names: ['P1', 'P2', 'P3', 'P4', 'P5', 'P6']
+
+Transitions: ['00c1512f-e5e1-4890-a703-4a98ad566060', 'c8f2eedb-cd16-4c0f-a43b-fa21081ea22e', 'ea068c9b-fc93-4790-8783-91033bdb42ee', 'cf8fa2cf-fc18-4b64-b33d-5319d55cc9ca', 'c1244870-2ae8-4269-9d24-3b0ef1421f61', '052971c6-f9fd-48ff-b92f-6a153ab8e49b']
+Transition names: ['T1', 'T2', 'T3', 'T4', 'T5', 'T6']
+
+I (input) matrix:
+[[0 1 0 0 0 0]
+ [1 0 0 0 0 0]
+ [0 0 1 0 0 0]
+ [0 0 0 1 0 0]
+ [0 0 0 0 1 0]
+ [1 0 0 0 0 0]]
+
+O (output) matrix:
+[[1 0 1 0 0 0]
+ [0 0 0 1 0 0]
+ [0 0 0 0 1 0]
+ [0 0 0 0 1 0]
+ [0 1 0 0 0 0]
+ [0 0 0 0 0 1]]
+
+Initial marking M0:
+[0 1 0 0 0 0]

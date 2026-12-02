@@ -1,0 +1,42 @@
+{
+  "pnml": "testcases/task1/test_6/example.pnml",
+  "thresholds": [
+    15
+  ],
+  "results": {
+    "15": {
+      "BFS": {
+        "time_s": 10.386750166973798,
+        "memory_mb": 18.270188331604004,
+        "states": 32768,
+        "timeout": false
+      },
+      "DFS": {
+        "time_s": 10.361137583997333,
+        "memory_mb": 22.620965003967285,
+        "states": 32768,
+        "timeout": false
+      },
+      "BDD": {
+        "time_s": 11.519256830215454,
+        "memory_mb": 2.8885602951049805,
+        "states": 32768,
+        "timeout": false
+      }
+    }
+  },
+  "averages": {
+    "BFS": {
+      "avg_time_s": 10.386750166973798,
+      "avg_memory_mb": 18.270188331604004
+    },
+    "DFS": {
+      "avg_time_s": 10.361137583997333,
+      "avg_memory_mb": 22.620965003967285
+    },
+    "BDD": {
+      "avg_time_s": 11.519256830215454,
+      "avg_memory_mb": 2.8885602951049805
+    }
+  }
+}
